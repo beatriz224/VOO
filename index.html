@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <beatriz>
+        <apresentacao>
+            Eu sou a Beatriz, tenho 17 anos sou estudante de desenvolvimento web orientodo ao objeto
+        </apresentacao>
+        <o_que_eu_vou_apreender>
+            <h2>
+                O que eu vou aprender?
+            </h2>
+            <p>
+                Eu vou aprender a programar em JavaScript, para construir um Aeroporto utilizando desta linguagem de
+                programação.
+            </p>
+        </o_que_eu_vou_apreender>
+
+        <duvida>
+            <img src="formulario.png" alt="">
+            <a target="_blank" onclick='javascipt:verificarseurlexiste("https:\/\/ifpr.edu.br/")'>
+                
+                <label alt="Questionario" for="">
+                    <h2 title="questionario">titulo da imagem</h2>
+                    <img src="forms.google" alt="forms">
+                </label>
+            </a>
+        </duvida>
+    </beatriz>
+    <script>
+        function verificarseurlexiste(url){
+        var objrequisicao= new XMLHttpRequest();
+        objrequisicao.open('GET', url, true);
+        objrequisicao.onreadystatechange=function(){
+            if(objrequisicao.readyState===4){
+                if (objrequisicao.status ===200){
+                    window.open(url,_blank);
+                } else{
+                    alert('Url não encontrada');
+                }
+            }else{
+                    alert('requisição tem readyState diferente de 4');
+                    alert('Status de requisição  '+ objrequisicao.readyState);
+
+                }
+            };
+            objrequisicao.send();
+
+        }
+
+
+    </script>
+
+</body>
+</html>
